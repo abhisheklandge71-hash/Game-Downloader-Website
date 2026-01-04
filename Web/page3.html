@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Page 3 — Games</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body{background:#22123a;color:#fff;font-family: Arial, sans-serif;padding:20px}
+        .nav{margin-bottom:16px}
+        .games{display:flex;gap:24px;flex-wrap:wrap}
+        .card{background:#2b1a44;padding:16px;border-radius:8px;width:320px}
+        .board{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+        .cell{background:#fff;color:#000;padding:18px;font-size:26px;text-align:center;border-radius:6px;cursor:pointer}
+        .rps-buttons button{margin:6px}
+    </style>
+</head>
+<body>
+    <div class="nav"><a href="index.html">← Back to Home</a></div>
+    <h1>Page 3 — Mini Games</h1>
+    <div class="games">
+        <div class="card" id="tic-tac-toe">
+            <h2>Tic Tac Toe</h2>
+            <div class="board" id="ttt-board">
+                <div class="cell" data-i="0"></div>
+                <div class="cell" data-i="1"></div>
+                <div class="cell" data-i="2"></div>
+                <div class="cell" data-i="3"></div>
+                <div class="cell" data-i="4"></div>
+                <div class="cell" data-i="5"></div>
+                <div class="cell" data-i="6"></div>
+                <div class="cell" data-i="7"></div>
+                <div class="cell" data-i="8"></div>
+            </div>
+            <p id="ttt-status"></p>
+            <button id="ttt-reset">Reset</button>
+        </div>
+
+        <div class="card" id="rps">
+            <h2>Rock · Paper · Scissors</h2>
+            <div class="rps-buttons">
+                <button data-choice="rock">Rock</button>
+                <button data-choice="paper">Paper</button>
+                <button data-choice="scissors">Scissors</button>
+            </div>
+            <p id="rps-result"></p>
+            <button id="rps-reset">Reset</button>
+        </div>
+    </div>
+
+    <script>
+        // Tic Tac Toe
+        (function(){
+            const boardEl = document.getElementById('ttt-board');
+            const cells = Array.from(boardEl.querySelectorAll('.cell'));
+            const status = document.getElementById('ttt-status');
+            const resetBtn = document.getElementById('ttt-reset');
+            let state = Array(9).fill('');
+            let turn = 'X';
+            const wins = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+            function check(){
+                for(const w of wins){
+                    const [a,b,c]=w;
+                    if(state[a] && state[a]===state[b] && state[a]===state[c]) return state[a];
+                }
+                return state.every(Boolean)?'draw':'';
+            }
+            function render(){
+                cells.forEach((c,i)=> c.textContent = state[i]);
+                const res = check();
+                if(res==='draw') status.textContent = 'Draw!';
+                else if(res) status.textContent = res + ' wins!';
+                else status.textContent = 'Turn: ' + turn;
+            }
+            cells.forEach(c=> c.addEventListener('click', ()=>{
+                const i = Number(c.dataset.i);
+                if(state[i] || check()) return;
+                state[i]=turn; turn = turn==='X'?'O':'X'; render();
+            }));
+            resetBtn.addEventListener('click', ()=>{ state=Array(9).fill(''); turn='X'; render(); });
+            render();
+        })();
+
+        // Rock Paper Scissors
+        (function(){
+            const buttons = Array.from(document.querySelectorAll('#rps button[data-choice]'));
+            const result = document.getElementById('rps-result');
+            const reset = document.getElementById('rps-reset');
+            function comp(){ return ['rock','paper','scissors'][Math.floor(Math.random()*3)]; }
+            function decide(p,c){ if(p===c) return 'Tie';
+                if((p==='rock'&&c==='scissors')||(p==='paper'&&c==='rock')||(p==='scissors'&&c==='paper')) return 'You win!';
+                return 'You lose.';
+            }
+            buttons.forEach(b=> b.addEventListener('click', ()=>{
+                const p = b.dataset.choice;
+                const c = comp();
+                result.textContent = `You: ${p} — Computer: ${c} → ${decide(p,c)}`;
+            }));
+            reset.addEventListener('click', ()=> result.textContent='');
+        })();
+    </script>
+</body>
+</html>

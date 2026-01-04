@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GamesPool</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="./favicons/favicon.ico">
+    <style>
+        body {
+            margin: 0;
+            font-family: Candara, 'Segoe UI', Arial, sans-serif;
+            background: #22123a;
+            color: #fff;
+            min-height: 100vh;
+        }
+        /* Search clear button styles */
+        .search-wrapper{ position: relative; display: inline-block; }
+        .search-icon{ position: absolute; right: 10px; top: 50%; transform: translateY(-50%); pointer-events: none; }
+        .search-clear{ position: absolute; right: 34px; top: 50%; transform: translateY(-50%); background: transparent; border: none; color: #bbb; font-size: 14px; cursor: pointer; padding: 0; line-height: 1; display: none; }
+        .search-clear.visible{ display: block; }
+        .no-results{ display:none; text-align:center; padding:18px 12px; color:#f88; font-weight:600; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo"><img class="imglogo" src="./favicons/Logo.png" alt="favicon">GamesPool</a>
+            <nav>
+                <ul class="navbar-menu">
+                    <li><a href="#">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">Categories</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Action</a></li>
+                            <li><a href="#">Adventure</a></li>
+                            <li><a href="#">Anime</a></li>
+                            <li><a href="#">Arcade</a></li>
+                            <li><a href="#">Racing</a></li>
+                            <li><a href="#">Casual</a></li>
+                            <li><a href="#">Fighting</a></li>
+                            <li><a href="#">Horror</a></li>
+                            <li><a href="#">Nintendo Switch</a></li>
+                            <li><a href="#">Platformer</a></li>
+                            <li><a href="#">Playstation</a></li>
+                            <li><a href="#">Puzzle</a></li>
+                            <li><a href="#">Racing</a></li>
+                            <li><a href="#">Shooting</a></li>
+                            <li><a href="#">Simulation</a></li>
+                            <li><a href="#">Sports</a></li>
+                            <li><a href="#">Strategy</a></li>
+                            <li><a href="#">VN</a></li>
+                            <li><a href="#">Xbox</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="FAQ.html">FAQ's</a></li>
+                </ul>
+            </nav>
+            <form class="navbar-search-form">
+                <div class="search-wrapper">
+                    <input type="text" class="navbar-search" placeholder="Search games..." aria-label="Search games">
+                    <button type="button" class="search-clear" aria-label="Clear search">✖</button>
+                    <span class="search-icon">🔍</span>
+                </div>
+            </form>
+        </div>
+        <div class="navbar-marquee">
+            <marquee class="marq" scrollamount="8" onmouseover="this.stop();" onmouseout="this.start();">
+                FREE TO PLAY 🎮 | Welcome to <span class="span">GamesPool</span> 
+            </marquee>
+        </div>
+    </header>
+    <main class="main-content">
+        <section class="content">
+            <div class="post-list">
+                <article class="post">
+                    <img src="./Thumbnails/Where winds meet.jpg" alt="Game 1">
+                    <h3>Where Winds Meet</h3>
+                        <h3><a class="btn-trailer" href="https://www.youtube.com/watch?v=NhgJ7UFubTc">Watch Trailer</a></h3>
+                    <p>Where Winds Meet is an epic Wuxia open-world action-adventure RPG set in ancient China at the tenth century. Players will assume the role of a young sword master as they embark on a journey to uncover the mysteries of their own identity. Let the wind carry your legend on an epic journey to the East! <br> <a class="btn-download" href="https://store.steampowered.com/app/3564740/Where_Winds_Meet/">Download</a></p>
+                    <div class="sys-req">
+                        <strong>Minimum:</strong>
+                        <ul>
+                            <li>OS: Windows 10/11 64-bit</li>
+                            <li>Processor: Core i7-7700K / Ryzen 5 1600</li>
+                            <li>Memory: 16 GB RAM</li>
+                            <li>Graphics: GTX 1060 (6 GB) / RX 480 (8 GB)</li>
+                            <li>DirectX: Version 12</li>
+                            <li>Storage: 100 GB available space</li>
+                        </ul>
+                        <strong>Recommended:</strong>
+                        <ul>
+                            <li>OS: Windows 10/11 64-bit</li>
+                            <li>Processor: Core i7-10700 / Ryzen 7 3700X</li>
+                            <li>Memory: 32 GB RAM</li>
+                            <li>Graphics: RTX 2070 SUPER / RX 6700 XT / ARC A750</li>
+                            <li>DirectX: Version 12</li>
+                            <li>Storage: 100 GB available space (SSD recommended)</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="post">
+                    <img src="./Thumbnails/Delta force.jpg" alt="Game 2">
+                    <h3>Delta Force</h3>
+                          <h3><a class="btn-trailer" href="https://www.youtube.com/watch?v=_hwtosVfqog">Watch Trailer</a></h3>
+                  <p>Delta Force is back! The iconic series returns as the definitive free-to-play modern team-based tactical shooter and featuring three distinct gameplay modes: large-scale PvP warfare, intense extraction shooter action, and a remake of the legendary Black Hawk Down campaign. <br> <a class="btn-download" href="https://store.steampowered.com/app/2507950/Delta_Force/">Download</a></p>
+                    <div class="sys-req">
+                        <strong>Minimum:</strong>
+                        <ul>
+                            <li>Requires a 64-bit processor and operating system</li>
+                            <li>OS: Windows 10 64 bit</li>
+                            <li>Processor: Intel Core i3-4150 / AMD FX-6300</li>
+                            <li>Memory: 8 GB RAM</li>
+                            <li>Graphics: Nvidia Geforce GTX 660 / AMD HD 7870 / Intel Arc A380</li>
+                            <li>DirectX: Version 12</li>
+                            <li>Storage: 88 GB available space</li>
+                        </ul>
+                        <strong>Recommended:</strong>
+                        <ul>
+                            <li>Requires a 64-bit processor and operating system</li>
+                            <li>OS: Windows 10 64 bit</li>
+                            <li>Processor: Intel Core i5-6500 / AMD Ryzen 5 1500x</li>
+                            <li>Memory: 16 GB RAM</li>
+                            <li>Graphics: Nvidia Geforce GTX 1060 5G / AMD RX5500 XT / Intel Arc A580</li>
+                            <li>DirectX: Version 12</li>
+                            <li>Storage: 88 GB available space</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="post">
+                    <img src="./Thumbnails/Counter strike II.jpg" alt="Game 3">
+                    <h3>Counter Strike II</h3>
+                        <h3><a class="btn-trailer" href="https://www.youtube.com/watch?v=ExZtISgOxEQ">Watch Trailer</a></h3>
+                    <p>For over two decades, Counter-Strike has offered an elite competitive experience, one shaped by millions of players from across the globe. And now the next chapter in the CS story is about to begin. This is Counter-Strike 2. <br> <a class="btn-download" href="https://store.steampowered.com/app/730/CounterStrike_2/">Download</a></p>
+                    <div class="sys-req">
+                        <strong>Minimum:</strong>
+                        <ul>
+                            <li>OS: Windows 10</li>
+                            <li>Processor: 4 hardware CPU threads - Intel Core i5 750 or higher</li>
+                            <li>Memory: 8 GB RAM</li>
+                            <li>Graphics: Video card 1 GB+; DirectX 11 compatible, Shader Model 5.0</li>
+                            <li>DirectX: Version 11</li>
+                            <li>Storage: 85 GB available space</li>
+                        </ul>
+                        <strong>Recommended:</strong>
+                        <ul>
+                            <li>OS: Windows 10/11 (64-bit)</li>
+                            <li>Processor: Intel Core i5 (modern equivalent)</li>
+                            <li>Memory: 16 GB RAM</li>
+                            <li>Graphics: NVIDIA GTX 1060 / RTX 2060 or better</li>
+                            <li>Storage: 85 GB SSD</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="post">
+                    <img src="./Thumbnails/Dota 2.jpg" alt="Game 4">
+                    <h3>Dota 2</h3>
+                        <h3><a class="btn-trailer" href="https://www.youtube.com/watch?v=-cSFPIwMEq4">Watch Trailer</a></h3>
+                    <p> Every day, millions of players worldwide enter battle as one of over a hundred Dota heroes. And no matter if it's their 10th hour of play or 1,000th, there's always something new to discover. With regular updates that ensure a constant evolution of gameplay, features, and heroes, Dota 2 has taken on a life of its own.<br> <a class="btn-download" href="https://store.steampowered.com/app/570/Dota_2/">Download</a></p>
+                    <div class="sys-req">
+                        <strong>Minimum:</strong>
+                        <ul>
+                            <li>OS: Windows 7 or newer</li>
+                            <li>Processor: Dual core from Intel or AMD at 2.8 GHz</li>
+                            <li>Memory: 4 GB RAM</li>
+                            <li>Graphics: NVIDIA GeForce 8600/9600GT, ATI/AMD Radeon HD2600/3600</li>
+                            <li>DirectX: Version 11</li>
+                            <li>Storage: 60 GB available space</li>
+                        </ul>
+                        <strong>Recommended:</strong>
+                        <ul>
+                            <li>OS: Windows 10 (64-bit)</li>
+                            <li>Processor: Quad-core 3.0 GHz (modern equivalent)</li>
+                            <li>Memory: 8 GB RAM</li>
+                            <li>Graphics: NVIDIA GTX 970 / GTX 1060 or equivalent</li>
+                            <li>Storage: 60 GB SSD</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="post">
+                    <img src="./Thumbnails/PUBG Battlegrounds.jpg" alt="Game 5">
+                    <h3>PUBG: Battlegrounds</h3>
+                        <h3><a class="btn-trailer" href="https://www.youtube.com/watch?v=ikankREkVxM">Watch Trailer</a></h3>
+                    <p>PUBG: BATTLEGROUNDS, the high-stakes winner-take-all shooter that started the Battle Royale craze, is free-to-play! Drop into diverse maps, loot unique weapons and supplies, and survive in an ever-shrinking zone where every turn could be your last. <br> <a class="btn-download" href="https://store.steampowered.com/app/578080/PUBG_BATTLEGROUNDS/">Download</a></p>
+                    <div class="sys-req">
+                        <strong>Minimum:</strong>
+                        <ul>
+                            <li>OS: 64-bit Windows 7/8/10</li>
+                            <li>CPU: Intel Core i5-4430</li>
+                            <li>RAM: 8 GB</li>
+                            <li>GPU: NVIDIA GTX 960</li>
+                            <li>Storage: 30 GB</li>
+                        </ul>
+                        <strong>Recommended:</strong>
+                        <ul>
+                            <li>OS: 64-bit Windows 10</li>
+                            <li>CPU: Intel Core i5-6600K / Ryzen 5 1600</li>
+                            <li>RAM: 16 GB</li>
+                            <li>GPU: NVIDIA GTX 1060 / GTX 1660</li>
+                            <li>Storage: 30 GB SSD</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="post">
+                    <img src="./Thumbnails/Marvel Rivals.jpg" alt="Game 6">
+                    <h3>Marvel Rivals</h3>
+                        <h3><a class="btn-trailer" href="https://www.youtube.com/watch?v=-b0veB7q9P4">Watch Trailer</a></h3>
+                    <p>Marvel Rivals is a Super Hero Team-Based PVP Shooter! Assemble an all-star Marvel squad, devise countless strategies by combining powers to form unique Team-Up skills and fight in destructible, ever-changing battlefields across the continually evolving Marvel universe! <br> <a class="btn-download" href="https://store.steampowered.com/app/2767030/Marvel_Rivals/">Download</a></p>
+                    <div class="sys-req">
+                        <strong>Minimum:</strong>
+                        <ul>
+                            <li>OS: Windows 10 64-bit (1909 or newer)</li>
+                            <li>Processor: Intel Core i5-6600K / AMD Ryzen 5 1600X</li>
+                            <li>Memory: 16 GB RAM</li>
+                            <li>Graphics: NVIDIA GeForce GTX 1060 / AMD RX 580 / Intel Arc A380</li>
+                            <li>DirectX: Version 12</li>
+                            <li>Storage: 70 GB available space</li>
+                        </ul>
+                        <strong>Recommended:</strong>
+                        <ul>
+                            <li>OS: Windows 10 64-bit (1909 or newer)</li>
+                            <li>Processor: Intel Core i5-10400 / AMD Ryzen 5 5600X</li>
+                            <li>Memory: 16 GB RAM</li>
+                            <li>Graphics: NVIDIA GeForce RTX 2060 (Super) / AMD RX 5700 XT / Intel Arc A750</li>
+                            <li>DirectX: Version 12</li>
+                            <li>Storage: 70 GB available space (SSD recommended)</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="post">
+                    <img src="./Thumbnails/Apex Legends.jpg" alt="Game 7">
+                    <h3>Apex Legends</h3>
+                        <h3><a class="btn-trailer" href="https://www.youtube.com/watch?v=ThSKocfe5QE">Watch Trailer</a></h3>
+                    <p>Apex Legends is the award-winning, free-to-play Hero Shooter from Respawn Entertainment. Master an ever-growing roster of legendary characters with powerful abilities, and experience strategic squad play and innovative gameplay in the next evolution of Hero Shooter and Battle Royale. <br> <a class="btn-download" href="https://store.steampowered.com/app/1172470/Apex_Legends/">Download</a></p>
+                    <div class="sys-req">
+                        <strong>Minimum:</strong>
+                        <ul>
+                            <li>Requires a 64-bit processor and operating system</li>
+                            <li>OS: 64-bit Windows 10</li>
+                            <li>Processor: AMD FX 4350 or Intel Core i3 6300 (or equivalent)</li>
+                            <li>Memory: 6 GB RAM</li>
+                            <li>Graphics: AMD Radeon HD 7790 (2 GB) / NVIDIA GeForce GTX 950</li>
+                            <li>DirectX: Version 12</li>
+                            <li>Storage: 75 GB available space</li>
+                        </ul>
+                        <strong>Recommended:</strong>
+                        <ul>
+                            <li>Requires a 64-bit processor and operating system</li>
+                            <li>OS: 64-bit Windows 10</li>
+                            <li>Processor: Ryzen 5 CPU or equivalent</li>
+                            <li>Memory: 8 GB RAM</li>
+                            <li>Graphics: AMD Radeon R9 290 / NVIDIA GeForce GTX 970 or better</li>
+                            <li>DirectX: Version 12</li>
+                            <li>Storage: 75 GB available space (SSD recommended)</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="post">
+                    <img src="./Thumbnails/War Thunder.jpg" alt="Game 8">
+                    <h3>War Thunder</h3>
+                        <h3><a class="btn-trailer" href="https://www.youtube.com/watch?v=miVz9nsMYEw&list=RDmiVz9nsMYEw&start_radio=1">Watch Trailer</a></h3>
+                    <p>War Thunder is a free-to-play multiplayer game that features a vast selection of military vehicles from the 1920s to the present day. Experience realistic combat in various modes including air, land, and naval battles. <br> <a class="btn-download" href="https://store.steampowered.com/app/236390/War_Thunder/">Download</a></p>
+                    <div class="sys-req">
+                        <strong>Minimum:</strong>
+                        <ul>
+                            <li>OS: Windows 10 (64-bit)</li>
+                            <li>Processor: Dual-Core 2.2 GHz</li>
+                            <li>Memory: 4 GB RAM</li>
+                            <li>Graphics: DirectX 11 level video card (AMD Radeon 77XX / NVIDIA GeForce GTX 660)</li>
+                            <li>DirectX: Version 11</li>
+                            <li>Storage: 40 GB available space</li>
+                        </ul>
+                        <strong>Recommended:</strong>
+                        <ul>
+                            <li>OS: Windows 10/11 (64-bit)</li>
+                            <li>Processor: Intel Core i5 or Ryzen 5 3600 or better</li>
+                            <li>Memory: 16 GB RAM</li>
+                            <li>Graphics: Nvidia GeForce GTX 1060 or higher / Radeon RX 570 or higher</li>
+                            <li>DirectX: Version 12</li>
+                            <li>Storage: 95 GB available space</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="post">
+                    <img src="./Thumbnails/Rainbow 6.jpg" alt="Game 9">
+                    <h3>Rainbow Six Siege</h3>
+                        <h3><a class="btn-trailer" href="https://www.youtube.com/watch?v=BI9fgQY0d5I">Watch Trailer</a></h3>
+                    <p>Rainbow Six Siege X is the reference in tactical team shooters, where elite strategy and execution triumph. Enjoy free access to Quick Match, Unranked and Dual Front game modes with a selection of operators. <br> <a class="btn-download" href="https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege_X/">Download</a></p>
+                    <div class="sys-req">
+                        <strong>Minimum:</strong>
+                        <ul>
+                            <li>OS: Windows 10 / Windows 11 (64-bit)</li>
+                            <li>Processor: AMD Ryzen 3 3100 / Intel i3-8100</li>
+                            <li>Memory: 8 GB RAM</li>
+                            <li>Graphics: Nvidia GTX 1650 4GB / AMD RX 5500XT 4GB / Intel ARC A380 6GB</li>
+                            <li>DirectX: Version 12</li>
+                            <li>Network: Broadband Internet connection</li>
+                            <li>Storage: 65 GB available space</li>
+                        </ul>
+                        <strong>Recommended:</strong>
+                        <ul>
+                            <li>OS: Windows 11 (64-bit)</li>
+                            <li>Processor: AMD Ryzen 5 3600 / Intel i5-10400</li>
+                            <li>Memory: 8 GB RAM</li>
+                            <li>Graphics: NVIDIA RTX 2060 6GB / AMD RX 6600 8GB</li>
+                            <li>DirectX: Version 12</li>
+                            <li>Storage: 65 GB available space (SSD recommended)</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="post">
+                    <img src="./Thumbnails/Overwatch 2.jpg" alt="Game 10">
+                    <h3>Overwatch 2</h3>
+                        <h3><a class="btn-trailer" href="https://www.youtube.com/watch?v=LGgqyer-qr4">Watch Trailer</a></h3>
+                    <p>Overwatch 2 is a critically acclaimed, team-based shooter game set in an optimistic future with an evolving roster of heroes. Team up with friends and jump in today. <br> <a class="btn-download" href="https://store.steampowered.com/app/2357570/Overwatch_2/">Download</a></p>
+                    <div class="sys-req">
+                        <strong>Minimum:</strong>
+                        <ul>
+                            <li>OS: Windows 10 64-bit</li>
+                            <li>CPU: Intel Core i3</li>
+                            <li>RAM: 8 GB</li>
+                            <li>GPU: NVIDIA GeForce GTX 600 series / AMD Radeon HD 7000 series</li>
+                            <li>Storage: 50 GB</li>
+                        </ul>
+                        <strong>Recommended:</strong>
+                        <ul>
+                            <li>OS: Windows 10/11 64-bit</li>
+                            <li>CPU: Intel Core i5 or better</li>
+                            <li>RAM: 16 GB</li>
+                            <li>GPU: NVIDIA GTX 1060 / RTX 2060</li>
+                            <li>Storage: 50 GB SSD</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="post">
+                    <img src="./Thumbnails/The Sims 4.jpg" alt="The Sims 4">
+                    <h3>The Sims 4</h3>
+                        <h3><a class="btn-trailer" href="https://www.youtube.com/watch?v=WCVS01ZXBrk">Watch Trailer</a></h3>
+                    <p>Play with life and discover the possibilities. Unleash your imagination and create a world of Sims that’s wholly unique. Explore and customize every detail from Sims to homes–and much more. <br> <a class="btn-download" href="https://store.steampowered.com/app/1222670/The_Sims_4/">Download</a></p>
+                    <div class="sys-req">
+                        <strong>Minimum:</strong>
+                        <ul>
+                            <li>Requires a 64-bit processor and operating system</li>
+                            <li>OS: 64 Bit Required. Windows 10</li>
+                            <li>Processor: 3.3 GHz Intel Core i3-3220 (2 cores, 4 threads), AMD Ryzen 3 1200 3.1 GHz (4 cores) or better</li>
+                            <li>Memory: 4 GB RAM</li>
+                            <li>Graphics: 128 MB of Video RAM and support for Pixel Shader 3.0. Supported Video Cards: NVIDIA GeForce 6600 or better, ATI Radeon X1300 or better, Intel GMA X4500 or better</li>
+                            <li>DirectX: Version 11</li>
+                            <li>Network: Broadband Internet connection</li>
+                            <li>Storage: 26 GB available space</li>
+                        </ul>
+                        <strong>Recommended:</strong>
+                        <ul>
+                            <li>Requires a 64-bit processor and operating system</li>
+                            <li>OS: 64 Bit Windows 10</li>
+                            <li>Processor: Intel core i5 (4 cores), AMD Ryzen 5 or better</li>
+                            <li>Memory: 8 GB RAM</li>
+                            <li>Graphics: 1 GB of Video RAM, NVIDIA GTX 650, AMD Radeon HD 7750, or better</li>
+                            <li>DirectX: Version 11</li>
+                            <li>Network: Broadband Internet connection</li>
+                            <li>Storage: 51 GB available space</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="post">
+                    <img src="./Thumbnails/Destiny 2.jpg" alt="Destiny 2">
+                    <h3>Destiny 2</h3>
+                        <h3><a class="btn-trailer" href="https://www.youtube.com/watch?v=hdWkpbPTpmE">Watch Trailer</a></h3>
+                    <p>Destiny 2 is an action MMO with a single evolving world that you and your friends can join anytime, anywhere, absolutely free. <br> <a class="btn-download" href="https://store.steampowered.com/app/1085660/Destiny_2/">Download</a></p>
+                    <div class="sys-req">
+                        <strong>Minimum:</strong>
+                        <ul>
+                            <li>Requires a 64-bit processor and operating system</li>
+                            <li>OS: Windows® 10 64-bit (latest Service Pack)</li>
+                            <li>Processor: Intel® Core™ i3 3250 3.5 GHz or Intel Pentium G4560 3.5 GHz / AMD FX-4350 4.2 GHz</li>
+                            <li>Memory: 6 GB RAM</li>
+                            <li>Graphics: NVIDIA® GeForce® GTX 660 2GB or GTX 1050 2GB / AMD Radeon HD 7850 2GB</li>
+                            <li>Network: Broadband Internet connection</li>
+                            <li>Storage: 105 GB available space</li>
+                        </ul>
+                        <strong>Recommended:</strong>
+                        <ul>
+                            <li>Requires a 64-bit processor and operating system</li>
+                            <li>OS: Windows® 10 64-bit (latest Service Pack)</li>
+                            <li>Processor: Intel® Core™ i5 2400 3.4 GHz or i5 7400 3.5 GHz / AMD Ryzen R5 1600X 3.6 GHz</li>
+                            <li>Memory: 8 GB RAM</li>
+                            <li>Graphics: NVIDIA® GeForce® GTX 970 4GB or GTX 1060 6GB / AMD R9 390 8GB</li>
+                            <li>Network: Broadband Internet connection</li>
+                            <li>Storage: 105 GB available space</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="post">
+                    <img src="./Thumbnails/Skate.jpg" alt="Skate">
+                    <h3>Skate</h3>
+                        <h3><a class="btn-trailer" href="https://www.youtube.com/watch?v=-Mi9EKoBCSg">Watch Trailer</a></h3>
+                    <p>Experience improved Flick-It controls, the rich physics based skateboarding gameplay that provides those “only in skate.™“ moments and off-board exploration for full freedom in the online multiplayer world of San Vansterdam. <br> <a class="btn-download" href="https://store.steampowered.com/app/3354750/skate/">Download</a></p>
+                    <div class="sys-req">
+                        <strong>Minimum:</strong>
+                        <ul>
+                            <li>Requires a 64-bit processor and operating system</li>
+                            <li>OS: Win 10 64 Bit, non-launch version</li>
+                            <li>Processor: Intel Core i5-6600k or AMD Ryzen 3 3100</li>
+                            <li>Memory: 8 GB RAM</li>
+                            <li>Graphics: GeForce GTX 1050 Ti or Radeon RX 460 (4GB)</li>
+                            <li>DirectX: Version 12</li>
+                            <li>Network: Broadband Internet connection</li>
+                            <li>Storage: 25 GB available space</li>
+                        </ul>
+                        <strong>Recommended:</strong>
+                        <ul>
+                            <li>Requires a 64-bit processor and operating system</li>
+                            <li>OS: Win 10 64 Bit, non-launch version</li>
+                            <li>Processor: Intel Core i7 9700 or AMD Ryzen 5 3600</li>
+                            <li>Memory: 16 GB RAM</li>
+                            <li>Graphics: GeForce RTX 3060 (12GB) or Radeon RX 6600 XT (8GB)</li>
+                            <li>DirectX: Version 12</li>
+                            <li>Network: Broadband Internet connection</li>
+                            <li>Storage: 25 GB available space</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+            <div class="no-results" id="no-results">No results found!</div>
+            <!-- Pagination controls -->
+            <div class="pagination-container">
+                <ul class="pagination" id="pagination"></ul>
+            </div>
+        </section>
+    </main>
+    <script>
+        (function(){
+            const allPosts = Array.from(document.querySelectorAll('.post-list .post'));
+            let currentPosts = allPosts.slice();
+            const paginationEl = document.getElementById('pagination');
+            const itemsPerPage = 5; // items per page
+
+            function totalPages(){ return Math.max(1, Math.ceil(currentPosts.length / itemsPerPage)); }
+
+            function showPage(page){
+                const tp = totalPages();
+                const p = Math.min(Math.max(1, page), tp);
+                const start = (p - 1) * itemsPerPage;
+                const end = start + itemsPerPage;
+                // hide all then show only current page items from currentPosts
+                allPosts.forEach(post => post.style.display = 'none');
+                currentPosts.forEach((post, idx) => {
+                    post.style.display = (idx >= start && idx < end) ? '' : 'none';
+                });
+                renderPagination(p);
+                // update url (without reloading)
+                try{ history.replaceState(null, '', (location.pathname + '?page=' + p)); }catch(e){}
+            }
+
+            function renderPagination(active){
+                if(!paginationEl) return;
+                paginationEl.innerHTML = '';
+                const tp = totalPages();
+                function createItem(label, page, disabled){
+                    const li = document.createElement('li');
+                    li.className = 'page-item' + (disabled ? ' disabled' : '') + (page===active ? ' active' : '');
+                    const a = document.createElement('a');
+                    a.href = 'javascript:void(0)';
+                    a.textContent = label;
+                    a.addEventListener('click', (e) => { e.preventDefault(); if(!disabled) showPage(page); });
+                    li.appendChild(a);
+                    return li;
+                }
+
+                // Previous
+                paginationEl.appendChild(createItem('‹ Prev', Math.max(1, active-1), active===1));
+
+                // page numbers
+                for(let i = 1; i <= tp; i++){
+                    paginationEl.appendChild(createItem(i, i, false));
+                }
+
+                // Next
+                paginationEl.appendChild(createItem('Next ›', Math.min(tp, active+1), active===tp));
+            }
+
+            // init
+            document.addEventListener('DOMContentLoaded', ()=>{
+                // if no posts, hide pagination
+                if(allPosts.length === 0){ document.querySelector('.pagination-container').style.display = 'none'; return; }
+                // read page from URL ?page=
+                const params = new URLSearchParams(location.search);
+                const page = parseInt(params.get('page'),10) || 1;
+                showPage(page);
+            });
+
+            // expose methods for search to use
+            window.pagination = {
+                setFilteredPosts(filtered){
+                    if(Array.isArray(filtered)){
+                        currentPosts = filtered.slice();
+                    } else {
+                        currentPosts = allPosts.slice();
+                    }
+                    showPage(1);
+                },
+                reset(){ currentPosts = allPosts.slice(); const params = new URLSearchParams(location.search); const page = parseInt(params.get('page'),10) || 1; showPage(page); },
+                showPage
+            };
+        })();
+        // Client-side search: filter visible posts by title/description
+        (function(){
+            function debounce(fn, wait){ let t; return function(...a){ clearTimeout(t); t = setTimeout(()=>fn.apply(this,a), wait); }; }
+            const input = document.querySelector('.navbar-search');
+            const form = document.querySelector('.navbar-search-form');
+            if(!input) return;
+            if(form) form.addEventListener('submit', e => { e.preventDefault(); const v = input.value.trim(); doSearch(v); });
+
+            function doSearch(q){
+                try{
+                    const posts = Array.from(document.querySelectorAll('.post-list .post'));
+                    const val = (q||'').toLowerCase();
+
+                    if(!val){
+                        // restore full list and pagination
+                        if(window.pagination && typeof window.pagination.reset === 'function'){
+                            window.pagination.reset();
+                        } else {
+                            posts.forEach(p => p.style.display = '');
+                            const pag = document.querySelector('.pagination-container');
+                            if(pag) pag.style.display = '';
+                        }
+                        return;
+                    }
+
+                    const filtered = posts.filter(p => {
+                        const titleEl = p.querySelector('h3');
+                        const title = titleEl ? titleEl.innerText.toLowerCase() : '';
+                        const descEl = p.querySelector('p');
+                        const desc = descEl ? descEl.innerText.toLowerCase() : '';
+                        return title.includes(val) || desc.includes(val);
+                    });
+
+                    const noResultsEl = document.getElementById('no-results');
+                    if(window.pagination && typeof window.pagination.setFilteredPosts === 'function'){
+                        window.pagination.setFilteredPosts(filtered);
+                        // show/hide no-results and pagination
+                        const pagContainer = document.querySelector('.pagination-container');
+                        if(filtered.length === 0){
+                            if(noResultsEl) noResultsEl.style.display = '';
+                            if(pagContainer) pagContainer.style.display = 'none';
+                        } else {
+                            if(noResultsEl) noResultsEl.style.display = 'none';
+                            if(pagContainer) pagContainer.style.display = '';
+                        }
+                    }else{
+                        // fallback: show/hide directly
+                        posts.forEach(p => { p.style.display = filtered.includes(p) ? '' : 'none'; });
+                        const pag = document.querySelector('.pagination-container');
+                        if(filtered.length === 0){
+                            if(noResultsEl) noResultsEl.style.display = '';
+                            if(pag) pag.style.display = 'none';
+                        } else {
+                            if(noResultsEl) noResultsEl.style.display = 'none';
+                            if(pag) pag.style.display = '';
+                        }
+                    }
+                }catch(e){ console.error('Search failed', e); }
+            }
+
+            const clearBtn = document.querySelector('.search-clear');
+
+            input.addEventListener('input', debounce(e => {
+                const val = e.target.value.trim();
+                // toggle clear button visibility
+                if(clearBtn) {
+                    if(val) clearBtn.classList.add('visible'); else clearBtn.classList.remove('visible');
+                }
+                doSearch(val);
+            }, 200));
+
+            if(clearBtn){
+                clearBtn.addEventListener('click', function(){
+                    input.value = '';
+                    clearBtn.classList.remove('visible');
+                    doSearch('');
+                    input.focus();
+                });
+            }
+        })();
+    </script>
+    <script>
+        (function(){
+            // Map lowercase titles to genre arrays (keys must match h3 text lowercased)
+            const titleToGenres = {
+                'where winds meet': ['action','adventure','rpg'],
+                'delta force': ['shooter','action'],
+                'counter strike ii': ['shooter','action'],
+                'dota 2': ['moba','strategy'],
+                'pubg: battlegrounds': ['battle royale','shooter'],
+                'marvel rivals': ['shooter','pvp'],
+                'apex legends': ['battle royale','shooter'],
+                'war thunder': ['simulation','action'],
+                'rainbow six siege': ['shooter','tactical'],
+                'overwatch 2': ['shooter','hero','action'],
+                'celeste': ['platformer','indie'],
+                'stardew valley': ['simulation','casual'],
+                'hollow knight': ['metroidvania','platformer','indie'],
+                'the sims 4': ['simulation','casual'],
+                'destiny 2': ['shooter','mmo'],
+                'skate': ['sports']
+            };
+
+            const catLinks = document.querySelectorAll('.dropdown-menu a');
+            const posts = Array.from(document.querySelectorAll('.post-list .post'));
+            const pag = document.querySelector('.pagination-container');
+
+            function showAll(){
+                posts.forEach(p => p.style.display = '');
+                if(pag) pag.style.display = '';
+            }
+
+            function filterByCategory(cat){
+                const c = (cat||'').trim().toLowerCase();
+                if(!c || c==='home' || c==='all') { showAll(); return; }
+                posts.forEach(p => {
+                    const titleEl = p.querySelector('h3');
+                    const t = titleEl ? titleEl.innerText.trim().toLowerCase() : '';
+                    const genres = titleToGenres[t] || [];
+                    // also match if category appears directly in title
+                    const match = genres.includes(c) || t.includes(c);
+                    p.style.display = match ? '' : 'none';
+                });
+                if(pag) pag.style.display = 'none';
+            }
+
+            catLinks.forEach(a => {
+                a.addEventListener('click', function(e){
+                    e.preventDefault();
+                    const cat = this.innerText || this.textContent || '';
+                    // highlight active
+                    catLinks.forEach(x => x.classList.remove('active-cat'));
+                    this.classList.add('active-cat');
+                    filterByCategory(cat);
+                });
+            });
+        })();
+    </script>
+    <footer class="footer">
+        &copy; 2025 GamesPool! All rights reserved.
+    </footer>
+</body>
+</html>
